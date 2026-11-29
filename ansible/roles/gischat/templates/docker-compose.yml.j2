@@ -9,6 +9,7 @@ services:
     image: {{ gischat_docker_image }}:{{ gischat_version_tag }}
     container_name: gischat-api-{{ gischat_environment }}
     environment:
+      - FORWARDED_ALLOW_IPS=172.18.0.1
       - ENVIRONMENT={{ gischat_environment }}
       - NB_UVICORN_WORKERS={{ gischat_nb_uvicorn_workers }}
       - CHANNELS={{ gischat_channels}}
