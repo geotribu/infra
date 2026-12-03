@@ -5,6 +5,9 @@
 
   pre_tasks:
     - name: "Assert that a limit is provided"
+      tags:
+        - setup
+        - deploy
       ansible.builtin.assert:
         that:
           - ansible_limit is defined
@@ -14,6 +17,8 @@
 
     - name: "Install apt packages"
       become: true
+      tags:
+        - setup
       ansible.builtin.apt:
         name: "{{ item }}"
         state: present
@@ -34,6 +39,10 @@
   roles:
     - role: geerlingguy.docker
       become: true
+      tags:
+        - setup
     - role: nginxinc.nginx
       become: true
+      tags:
+        - setup
     - role: gischat
