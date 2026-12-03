@@ -1,5 +1,5 @@
 ---
-gischat_version_tag: 3.6.1
+gischat_version_tag: 3.6.3
 redis_version_tag: 8
 
 gischat_environment: staging
