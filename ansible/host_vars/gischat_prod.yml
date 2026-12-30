@@ -10,7 +10,7 @@ gischat_channels: "QGIS,QGIS-be,QGIS-bg,QGIS-br,QGIS-ca,QGIS-ch,QGIS-de,QGIS-dk,
 gischat_rules: "Open QChat instance hosted by Geotribu. Let's chat with your fellow human GIS mates!"
 gischat_main_lang: "en"
 gischat_max_geojson_features: 200
-gischat_max_stored_messages: 5
+gischat_max_stored_messages: 6
 
 gischat_instance_id: !vault |
           $ANSIBLE_VAULT;1.1;AES256
